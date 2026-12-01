@@ -38,3 +38,6 @@ Roof material and roof shape from aerial imagery and lidar: proof-of-concept res
 
 ### [sea_of_wealth/](sea_of_wealth/)
 Ben Halpern's A Sea of Wealth book website.
+
+### [ohi_gulf_california/](ohi_gulf_california/)
+Ocean Health Index Gulf of California project website preview.
